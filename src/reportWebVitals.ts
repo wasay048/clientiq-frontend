@@ -1,5 +1,4 @@
 import { ReportHandler } from 'web-vitals';
-import 'dotenv/config';
 
 const reportWebVitals = (onPerfEntry?: ReportHandler) => {
   if (onPerfEntry && onPerfEntry instanceof Function) {
